@@ -287,6 +287,8 @@ footer {
     .image {
         grid-column: auto;
         height: 230px;
+        width: 80%;
+        max-width: 230px;
     }
 
     section {
