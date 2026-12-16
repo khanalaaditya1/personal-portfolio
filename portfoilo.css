@@ -284,12 +284,6 @@ footer {
         width: 90%;
     }
 
-    .image {
-        grid-column: auto;
-        height: 230px;
-        width: 80%;
-        max-width: 230px;
-    }
 
     section {
         padding: 25px;
