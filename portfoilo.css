@@ -301,13 +301,12 @@ footer {
         flex-wrap: wrap;
     }
 
-    #projects .card {
-    grid-template-columns: 1fr;
-    width: 100%;
-    }
-
     #projects img {
     max-width: 100%;
     height: auto;
+    }
+
+   .project-container {
+    grid-template-columns: 1fr;
     }
 }
