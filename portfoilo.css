@@ -309,4 +309,8 @@ footer {
    .project-container {
     grid-template-columns: 1fr;
     }
+
+    .first{
+        grid-template-columns: 1fr;
+    }
 }
