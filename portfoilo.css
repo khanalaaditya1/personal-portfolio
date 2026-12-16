@@ -227,7 +227,7 @@ footer {
 
     .image {
     grid-column: auto;
-    width: 100%;
+    width: 80%;
     max-width: 230px;
     height: 230px;
     margin: 0 auto;
